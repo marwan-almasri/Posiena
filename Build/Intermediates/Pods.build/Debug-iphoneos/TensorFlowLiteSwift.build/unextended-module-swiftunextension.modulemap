@@ -1,0 +1,4 @@
+
+module TensorFlowLite.__Swift {
+  exclude header "TensorFlowLite-Swift.h"
+}

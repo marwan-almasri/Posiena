@@ -1,0 +1,23 @@
+{
+  "version": 0,
+  "use-external-names": false,
+  "case-sensitive": false,
+  "roots": [{
+    "type": "directory",
+    "name": "/Users/maralmasri/Developer/Private/Posiena/Build/Products/Debug-iphoneos/TensorFlowLiteSwift/TensorFlowLite.framework/Modules",
+    "contents": [{
+      "type": "file",
+      "name": "module.modulemap",
+      "external-contents": "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Pods.build/Debug-iphoneos/TensorFlowLiteSwift.build/unextended-module.modulemap",
+    }]
+    },
+    {
+    "type": "directory",
+    "name": "/Users/maralmasri/Developer/Private/Posiena/Build/Products/Debug-iphoneos/TensorFlowLiteSwift/TensorFlowLite.framework/Headers",
+    "contents": [{
+      "type": "file",
+      "name": "TensorFlowLite-Swift.h",
+      "external-contents": "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Pods.build/Debug-iphoneos/TensorFlowLiteSwift.build/unextended-interface-header.h",
+    }]
+  }]
+}

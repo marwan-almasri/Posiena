@@ -1,0 +1,24 @@
+{
+  "source": "/Users/maralmasri/Developer/Private/Posiena/Posiena/ContentView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Error",
+        "location": {
+          "startingColumn": 16,
+          "startingLine": 65
+        }
+      },
+      {
+        "comment": "",
+        "key": "OK",
+        "location": {
+          "startingColumn": 20,
+          "startingLine": 66
+        }
+      }
+    ]
+  },
+  "version": 1
+}

@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "Bash(xcodebuild -workspace Posiena.xcworkspace -scheme Posiena -destination 'generic/platform=iOS' build)",
+      "Bash(pip3 install *)"
+    ]
+  }
+}

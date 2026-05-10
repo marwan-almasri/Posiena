@@ -1,0 +1,8 @@
+{
+  "" : {
+    "pch" : "/Users/maralmasri/Developer/Private/Posiena/Posiena/Build/Intermediates/Posiena.build/Debug-iphonesimulator/Posiena.build/Objects-normal/arm64/Posiena-primary-Bridging-header.pch"
+  },
+  "/Users/maralmasri/Developer/Private/Posiena/Posiena/Posiena/ContentView.swift" : {
+    "object" : "/Users/maralmasri/Developer/Private/Posiena/Posiena/Build/Intermediates/Posiena.build/Debug-iphonesimulator/Posiena.build/Objects-normal/arm64/ContentView.__XCPREVIEW_THUNKSUFFIX__.preview-thunk.o"
+  }
+}

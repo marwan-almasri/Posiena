@@ -1,0 +1,6 @@
+framework module Pods_Posiena {
+  umbrella header "Pods-Posiena-umbrella.h"
+
+  export *
+  module * { export * }
+}

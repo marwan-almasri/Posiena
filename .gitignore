@@ -1,0 +1,83 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+Icon?
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+
+# Xcode build artifacts
+build/
+Build/
+DerivedData/
+*.hmap
+*.ipa
+*.dSYM
+*.dSYM.zip
+*.xcarchive
+*.moved-aside
+*.xccheckout
+*.xcscmblueprint
+
+# Xcode user-specific files
+xcuserdata/
+*.xcuserstate
+*.pbxuser
+!default.pbxuser
+*.mode1v3
+!default.mode1v3
+*.mode2v3
+!default.mode2v3
+*.perspectivev3
+!default.perspectivev3
+
+# Swift Package Manager
+.swiftpm/
+.build/
+Packages/
+Package.pins
+# Package.resolved is intentionally tracked for apps — comment out next line
+# to ignore it.
+# Package.resolved
+
+# CocoaPods
+# We track Podfile and Podfile.lock; the Pods/ directory itself is regenerable
+# via `pod install` and pulls in third-party source we don't want in history.
+Pods/
+
+# Carthage
+Carthage/Build/
+
+# fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots/**/*.png
+fastlane/test_output
+
+# Editors / IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Claude Code per-machine settings (project-shared settings.json stays tracked)
+.claude/settings.local.json
+
+# Python (used by the scene-model prep script)
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+.venv/
+venv/
+env/
+
+# Project-specific
+# Backups produced by prepare_scene_model.py before re-injecting metadata.
+*.raw_backup

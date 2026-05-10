@@ -1,0 +1,108 @@
+{
+  "" : {
+    "diagnostics" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Pods.build/Debug-iphoneos/TensorFlowLiteSwift.build/Objects-normal/arm64/TensorFlowLiteSwift-master.dia",
+    "emit-module-dependencies" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Pods.build/Debug-iphoneos/TensorFlowLiteSwift.build/Objects-normal/arm64/TensorFlowLiteSwift-master-emit-module.d",
+    "emit-module-diagnostics" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Pods.build/Debug-iphoneos/TensorFlowLiteSwift.build/Objects-normal/arm64/TensorFlowLiteSwift-master-emit-module.dia",
+    "swift-dependencies" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Pods.build/Debug-iphoneos/TensorFlowLiteSwift.build/Objects-normal/arm64/TensorFlowLiteSwift-master.swiftdeps"
+  },
+  "/Users/maralmasri/Developer/Private/Posiena/Pods/TensorFlowLiteSwift/tensorflow/lite/swift/Sources/CoreMLDelegate.swift" : {
+    "const-values" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Pods.build/Debug-iphoneos/TensorFlowLiteSwift.build/Objects-normal/arm64/CoreMLDelegate.swiftconstvalues",
+    "dependencies" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Pods.build/Debug-iphoneos/TensorFlowLiteSwift.build/Objects-normal/arm64/CoreMLDelegate.d",
+    "diagnostics" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Pods.build/Debug-iphoneos/TensorFlowLiteSwift.build/Objects-normal/arm64/CoreMLDelegate.dia",
+    "index-unit-output-path" : "/Pods.build/Debug-iphoneos/TensorFlowLiteSwift.build/Objects-normal/arm64/CoreMLDelegate.o",
+    "llvm-bc" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Pods.build/Debug-iphoneos/TensorFlowLiteSwift.build/Objects-normal/arm64/CoreMLDelegate.bc",
+    "object" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Pods.build/Debug-iphoneos/TensorFlowLiteSwift.build/Objects-normal/arm64/CoreMLDelegate.o",
+    "swift-dependencies" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Pods.build/Debug-iphoneos/TensorFlowLiteSwift.build/Objects-normal/arm64/CoreMLDelegate.swiftdeps",
+    "swiftmodule" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Pods.build/Debug-iphoneos/TensorFlowLiteSwift.build/Objects-normal/arm64/CoreMLDelegate~partial.swiftmodule"
+  },
+  "/Users/maralmasri/Developer/Private/Posiena/Pods/TensorFlowLiteSwift/tensorflow/lite/swift/Sources/Delegate.swift" : {
+    "const-values" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Pods.build/Debug-iphoneos/TensorFlowLiteSwift.build/Objects-normal/arm64/Delegate.swiftconstvalues",
+    "dependencies" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Pods.build/Debug-iphoneos/TensorFlowLiteSwift.build/Objects-normal/arm64/Delegate.d",
+    "diagnostics" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Pods.build/Debug-iphoneos/TensorFlowLiteSwift.build/Objects-normal/arm64/Delegate.dia",
+    "index-unit-output-path" : "/Pods.build/Debug-iphoneos/TensorFlowLiteSwift.build/Objects-normal/arm64/Delegate.o",
+    "llvm-bc" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Pods.build/Debug-iphoneos/TensorFlowLiteSwift.build/Objects-normal/arm64/Delegate.bc",
+    "object" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Pods.build/Debug-iphoneos/TensorFlowLiteSwift.build/Objects-normal/arm64/Delegate.o",
+    "swift-dependencies" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Pods.build/Debug-iphoneos/TensorFlowLiteSwift.build/Objects-normal/arm64/Delegate.swiftdeps",
+    "swiftmodule" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Pods.build/Debug-iphoneos/TensorFlowLiteSwift.build/Objects-normal/arm64/Delegate~partial.swiftmodule"
+  },
+  "/Users/maralmasri/Developer/Private/Posiena/Pods/TensorFlowLiteSwift/tensorflow/lite/swift/Sources/Interpreter.swift" : {
+    "const-values" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Pods.build/Debug-iphoneos/TensorFlowLiteSwift.build/Objects-normal/arm64/Interpreter.swiftconstvalues",
+    "dependencies" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Pods.build/Debug-iphoneos/TensorFlowLiteSwift.build/Objects-normal/arm64/Interpreter.d",
+    "diagnostics" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Pods.build/Debug-iphoneos/TensorFlowLiteSwift.build/Objects-normal/arm64/Interpreter.dia",
+    "index-unit-output-path" : "/Pods.build/Debug-iphoneos/TensorFlowLiteSwift.build/Objects-normal/arm64/Interpreter.o",
+    "llvm-bc" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Pods.build/Debug-iphoneos/TensorFlowLiteSwift.build/Objects-normal/arm64/Interpreter.bc",
+    "object" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Pods.build/Debug-iphoneos/TensorFlowLiteSwift.build/Objects-normal/arm64/Interpreter.o",
+    "swift-dependencies" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Pods.build/Debug-iphoneos/TensorFlowLiteSwift.build/Objects-normal/arm64/Interpreter.swiftdeps",
+    "swiftmodule" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Pods.build/Debug-iphoneos/TensorFlowLiteSwift.build/Objects-normal/arm64/Interpreter~partial.swiftmodule"
+  },
+  "/Users/maralmasri/Developer/Private/Posiena/Pods/TensorFlowLiteSwift/tensorflow/lite/swift/Sources/InterpreterError.swift" : {
+    "const-values" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Pods.build/Debug-iphoneos/TensorFlowLiteSwift.build/Objects-normal/arm64/InterpreterError.swiftconstvalues",
+    "dependencies" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Pods.build/Debug-iphoneos/TensorFlowLiteSwift.build/Objects-normal/arm64/InterpreterError.d",
+    "diagnostics" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Pods.build/Debug-iphoneos/TensorFlowLiteSwift.build/Objects-normal/arm64/InterpreterError.dia",
+    "index-unit-output-path" : "/Pods.build/Debug-iphoneos/TensorFlowLiteSwift.build/Objects-normal/arm64/InterpreterError.o",
+    "llvm-bc" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Pods.build/Debug-iphoneos/TensorFlowLiteSwift.build/Objects-normal/arm64/InterpreterError.bc",
+    "object" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Pods.build/Debug-iphoneos/TensorFlowLiteSwift.build/Objects-normal/arm64/InterpreterError.o",
+    "swift-dependencies" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Pods.build/Debug-iphoneos/TensorFlowLiteSwift.build/Objects-normal/arm64/InterpreterError.swiftdeps",
+    "swiftmodule" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Pods.build/Debug-iphoneos/TensorFlowLiteSwift.build/Objects-normal/arm64/InterpreterError~partial.swiftmodule"
+  },
+  "/Users/maralmasri/Developer/Private/Posiena/Pods/TensorFlowLiteSwift/tensorflow/lite/swift/Sources/Model.swift" : {
+    "const-values" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Pods.build/Debug-iphoneos/TensorFlowLiteSwift.build/Objects-normal/arm64/Model.swiftconstvalues",
+    "dependencies" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Pods.build/Debug-iphoneos/TensorFlowLiteSwift.build/Objects-normal/arm64/Model.d",
+    "diagnostics" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Pods.build/Debug-iphoneos/TensorFlowLiteSwift.build/Objects-normal/arm64/Model.dia",
+    "index-unit-output-path" : "/Pods.build/Debug-iphoneos/TensorFlowLiteSwift.build/Objects-normal/arm64/Model.o",
+    "llvm-bc" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Pods.build/Debug-iphoneos/TensorFlowLiteSwift.build/Objects-normal/arm64/Model.bc",
+    "object" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Pods.build/Debug-iphoneos/TensorFlowLiteSwift.build/Objects-normal/arm64/Model.o",
+    "swift-dependencies" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Pods.build/Debug-iphoneos/TensorFlowLiteSwift.build/Objects-normal/arm64/Model.swiftdeps",
+    "swiftmodule" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Pods.build/Debug-iphoneos/TensorFlowLiteSwift.build/Objects-normal/arm64/Model~partial.swiftmodule"
+  },
+  "/Users/maralmasri/Developer/Private/Posiena/Pods/TensorFlowLiteSwift/tensorflow/lite/swift/Sources/QuantizationParameters.swift" : {
+    "const-values" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Pods.build/Debug-iphoneos/TensorFlowLiteSwift.build/Objects-normal/arm64/QuantizationParameters.swiftconstvalues",
+    "dependencies" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Pods.build/Debug-iphoneos/TensorFlowLiteSwift.build/Objects-normal/arm64/QuantizationParameters.d",
+    "diagnostics" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Pods.build/Debug-iphoneos/TensorFlowLiteSwift.build/Objects-normal/arm64/QuantizationParameters.dia",
+    "index-unit-output-path" : "/Pods.build/Debug-iphoneos/TensorFlowLiteSwift.build/Objects-normal/arm64/QuantizationParameters.o",
+    "llvm-bc" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Pods.build/Debug-iphoneos/TensorFlowLiteSwift.build/Objects-normal/arm64/QuantizationParameters.bc",
+    "object" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Pods.build/Debug-iphoneos/TensorFlowLiteSwift.build/Objects-normal/arm64/QuantizationParameters.o",
+    "swift-dependencies" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Pods.build/Debug-iphoneos/TensorFlowLiteSwift.build/Objects-normal/arm64/QuantizationParameters.swiftdeps",
+    "swiftmodule" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Pods.build/Debug-iphoneos/TensorFlowLiteSwift.build/Objects-normal/arm64/QuantizationParameters~partial.swiftmodule"
+  },
+  "/Users/maralmasri/Developer/Private/Posiena/Pods/TensorFlowLiteSwift/tensorflow/lite/swift/Sources/SignatureRunner.swift" : {
+    "const-values" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Pods.build/Debug-iphoneos/TensorFlowLiteSwift.build/Objects-normal/arm64/SignatureRunner.swiftconstvalues",
+    "dependencies" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Pods.build/Debug-iphoneos/TensorFlowLiteSwift.build/Objects-normal/arm64/SignatureRunner.d",
+    "diagnostics" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Pods.build/Debug-iphoneos/TensorFlowLiteSwift.build/Objects-normal/arm64/SignatureRunner.dia",
+    "index-unit-output-path" : "/Pods.build/Debug-iphoneos/TensorFlowLiteSwift.build/Objects-normal/arm64/SignatureRunner.o",
+    "llvm-bc" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Pods.build/Debug-iphoneos/TensorFlowLiteSwift.build/Objects-normal/arm64/SignatureRunner.bc",
+    "object" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Pods.build/Debug-iphoneos/TensorFlowLiteSwift.build/Objects-normal/arm64/SignatureRunner.o",
+    "swift-dependencies" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Pods.build/Debug-iphoneos/TensorFlowLiteSwift.build/Objects-normal/arm64/SignatureRunner.swiftdeps",
+    "swiftmodule" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Pods.build/Debug-iphoneos/TensorFlowLiteSwift.build/Objects-normal/arm64/SignatureRunner~partial.swiftmodule"
+  },
+  "/Users/maralmasri/Developer/Private/Posiena/Pods/TensorFlowLiteSwift/tensorflow/lite/swift/Sources/SignatureRunnerError.swift" : {
+    "const-values" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Pods.build/Debug-iphoneos/TensorFlowLiteSwift.build/Objects-normal/arm64/SignatureRunnerError.swiftconstvalues",
+    "dependencies" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Pods.build/Debug-iphoneos/TensorFlowLiteSwift.build/Objects-normal/arm64/SignatureRunnerError.d",
+    "diagnostics" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Pods.build/Debug-iphoneos/TensorFlowLiteSwift.build/Objects-normal/arm64/SignatureRunnerError.dia",
+    "index-unit-output-path" : "/Pods.build/Debug-iphoneos/TensorFlowLiteSwift.build/Objects-normal/arm64/SignatureRunnerError.o",
+    "llvm-bc" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Pods.build/Debug-iphoneos/TensorFlowLiteSwift.build/Objects-normal/arm64/SignatureRunnerError.bc",
+    "object" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Pods.build/Debug-iphoneos/TensorFlowLiteSwift.build/Objects-normal/arm64/SignatureRunnerError.o",
+    "swift-dependencies" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Pods.build/Debug-iphoneos/TensorFlowLiteSwift.build/Objects-normal/arm64/SignatureRunnerError.swiftdeps",
+    "swiftmodule" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Pods.build/Debug-iphoneos/TensorFlowLiteSwift.build/Objects-normal/arm64/SignatureRunnerError~partial.swiftmodule"
+  },
+  "/Users/maralmasri/Developer/Private/Posiena/Pods/TensorFlowLiteSwift/tensorflow/lite/swift/Sources/Tensor.swift" : {
+    "const-values" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Pods.build/Debug-iphoneos/TensorFlowLiteSwift.build/Objects-normal/arm64/Tensor.swiftconstvalues",
+    "dependencies" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Pods.build/Debug-iphoneos/TensorFlowLiteSwift.build/Objects-normal/arm64/Tensor.d",
+    "diagnostics" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Pods.build/Debug-iphoneos/TensorFlowLiteSwift.build/Objects-normal/arm64/Tensor.dia",
+    "index-unit-output-path" : "/Pods.build/Debug-iphoneos/TensorFlowLiteSwift.build/Objects-normal/arm64/Tensor.o",
+    "llvm-bc" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Pods.build/Debug-iphoneos/TensorFlowLiteSwift.build/Objects-normal/arm64/Tensor.bc",
+    "object" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Pods.build/Debug-iphoneos/TensorFlowLiteSwift.build/Objects-normal/arm64/Tensor.o",
+    "swift-dependencies" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Pods.build/Debug-iphoneos/TensorFlowLiteSwift.build/Objects-normal/arm64/Tensor.swiftdeps",
+    "swiftmodule" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Pods.build/Debug-iphoneos/TensorFlowLiteSwift.build/Objects-normal/arm64/Tensor~partial.swiftmodule"
+  },
+  "/Users/maralmasri/Developer/Private/Posiena/Pods/TensorFlowLiteSwift/tensorflow/lite/swift/Sources/TensorFlowLite.swift" : {
+    "const-values" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Pods.build/Debug-iphoneos/TensorFlowLiteSwift.build/Objects-normal/arm64/TensorFlowLite.swiftconstvalues",
+    "dependencies" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Pods.build/Debug-iphoneos/TensorFlowLiteSwift.build/Objects-normal/arm64/TensorFlowLite.d",
+    "diagnostics" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Pods.build/Debug-iphoneos/TensorFlowLiteSwift.build/Objects-normal/arm64/TensorFlowLite.dia",
+    "index-unit-output-path" : "/Pods.build/Debug-iphoneos/TensorFlowLiteSwift.build/Objects-normal/arm64/TensorFlowLite.o",
+    "llvm-bc" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Pods.build/Debug-iphoneos/TensorFlowLiteSwift.build/Objects-normal/arm64/TensorFlowLite.bc",
+    "object" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Pods.build/Debug-iphoneos/TensorFlowLiteSwift.build/Objects-normal/arm64/TensorFlowLite.o",
+    "swift-dependencies" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Pods.build/Debug-iphoneos/TensorFlowLiteSwift.build/Objects-normal/arm64/TensorFlowLite.swiftdeps",
+    "swiftmodule" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Pods.build/Debug-iphoneos/TensorFlowLiteSwift.build/Objects-normal/arm64/TensorFlowLite~partial.swiftmodule"
+  }
+}

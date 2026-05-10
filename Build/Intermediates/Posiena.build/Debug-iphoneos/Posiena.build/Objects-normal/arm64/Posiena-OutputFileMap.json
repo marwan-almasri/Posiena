@@ -1,0 +1,99 @@
+{
+  "" : {
+    "diagnostics" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Posiena.build/Debug-iphoneos/Posiena.build/Objects-normal/arm64/Posiena-primary.dia",
+    "emit-module-dependencies" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Posiena.build/Debug-iphoneos/Posiena.build/Objects-normal/arm64/Posiena-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Posiena.build/Debug-iphoneos/Posiena.build/Objects-normal/arm64/Posiena-primary-emit-module.dia",
+    "pch" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Posiena.build/Debug-iphoneos/Posiena.build/Objects-normal/arm64/Posiena-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Posiena.build/Debug-iphoneos/Posiena.build/Objects-normal/arm64/Posiena-primary.swiftdeps"
+  },
+  "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Posiena.build/Debug-iphoneos/Posiena.build/DerivedSources/GeneratedAssetSymbols.swift" : {
+    "const-values" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Posiena.build/Debug-iphoneos/Posiena.build/Objects-normal/arm64/GeneratedAssetSymbols.swiftconstvalues",
+    "dependencies" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Posiena.build/Debug-iphoneos/Posiena.build/Objects-normal/arm64/GeneratedAssetSymbols.d",
+    "diagnostics" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Posiena.build/Debug-iphoneos/Posiena.build/Objects-normal/arm64/GeneratedAssetSymbols.dia",
+    "index-unit-output-path" : "/Posiena.build/Debug-iphoneos/Posiena.build/Objects-normal/arm64/GeneratedAssetSymbols.o",
+    "llvm-bc" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Posiena.build/Debug-iphoneos/Posiena.build/Objects-normal/arm64/GeneratedAssetSymbols.bc",
+    "object" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Posiena.build/Debug-iphoneos/Posiena.build/Objects-normal/arm64/GeneratedAssetSymbols.o",
+    "swift-dependencies" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Posiena.build/Debug-iphoneos/Posiena.build/Objects-normal/arm64/GeneratedAssetSymbols.swiftdeps",
+    "swiftmodule" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Posiena.build/Debug-iphoneos/Posiena.build/Objects-normal/arm64/GeneratedAssetSymbols~partial.swiftmodule"
+  },
+  "/Users/maralmasri/Developer/Private/Posiena/Posiena/Camera/CameraViewController.swift" : {
+    "const-values" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Posiena.build/Debug-iphoneos/Posiena.build/Objects-normal/arm64/CameraViewController.swiftconstvalues",
+    "dependencies" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Posiena.build/Debug-iphoneos/Posiena.build/Objects-normal/arm64/CameraViewController.d",
+    "diagnostics" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Posiena.build/Debug-iphoneos/Posiena.build/Objects-normal/arm64/CameraViewController.dia",
+    "index-unit-output-path" : "/Posiena.build/Debug-iphoneos/Posiena.build/Objects-normal/arm64/CameraViewController.o",
+    "llvm-bc" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Posiena.build/Debug-iphoneos/Posiena.build/Objects-normal/arm64/CameraViewController.bc",
+    "object" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Posiena.build/Debug-iphoneos/Posiena.build/Objects-normal/arm64/CameraViewController.o",
+    "swift-dependencies" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Posiena.build/Debug-iphoneos/Posiena.build/Objects-normal/arm64/CameraViewController.swiftdeps",
+    "swiftmodule" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Posiena.build/Debug-iphoneos/Posiena.build/Objects-normal/arm64/CameraViewController~partial.swiftmodule"
+  },
+  "/Users/maralmasri/Developer/Private/Posiena/Posiena/Camera/MLPipeline.swift" : {
+    "const-values" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Posiena.build/Debug-iphoneos/Posiena.build/Objects-normal/arm64/MLPipeline.swiftconstvalues",
+    "dependencies" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Posiena.build/Debug-iphoneos/Posiena.build/Objects-normal/arm64/MLPipeline.d",
+    "diagnostics" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Posiena.build/Debug-iphoneos/Posiena.build/Objects-normal/arm64/MLPipeline.dia",
+    "index-unit-output-path" : "/Posiena.build/Debug-iphoneos/Posiena.build/Objects-normal/arm64/MLPipeline.o",
+    "llvm-bc" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Posiena.build/Debug-iphoneos/Posiena.build/Objects-normal/arm64/MLPipeline.bc",
+    "object" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Posiena.build/Debug-iphoneos/Posiena.build/Objects-normal/arm64/MLPipeline.o",
+    "swift-dependencies" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Posiena.build/Debug-iphoneos/Posiena.build/Objects-normal/arm64/MLPipeline.swiftdeps",
+    "swiftmodule" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Posiena.build/Debug-iphoneos/Posiena.build/Objects-normal/arm64/MLPipeline~partial.swiftmodule"
+  },
+  "/Users/maralmasri/Developer/Private/Posiena/Posiena/Camera/OverlayView.swift" : {
+    "const-values" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Posiena.build/Debug-iphoneos/Posiena.build/Objects-normal/arm64/OverlayView.swiftconstvalues",
+    "dependencies" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Posiena.build/Debug-iphoneos/Posiena.build/Objects-normal/arm64/OverlayView.d",
+    "diagnostics" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Posiena.build/Debug-iphoneos/Posiena.build/Objects-normal/arm64/OverlayView.dia",
+    "index-unit-output-path" : "/Posiena.build/Debug-iphoneos/Posiena.build/Objects-normal/arm64/OverlayView.o",
+    "llvm-bc" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Posiena.build/Debug-iphoneos/Posiena.build/Objects-normal/arm64/OverlayView.bc",
+    "object" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Posiena.build/Debug-iphoneos/Posiena.build/Objects-normal/arm64/OverlayView.o",
+    "swift-dependencies" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Posiena.build/Debug-iphoneos/Posiena.build/Objects-normal/arm64/OverlayView.swiftdeps",
+    "swiftmodule" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Posiena.build/Debug-iphoneos/Posiena.build/Objects-normal/arm64/OverlayView~partial.swiftmodule"
+  },
+  "/Users/maralmasri/Developer/Private/Posiena/Posiena/ContentView.swift" : {
+    "const-values" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Posiena.build/Debug-iphoneos/Posiena.build/Objects-normal/arm64/ContentView.swiftconstvalues",
+    "dependencies" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Posiena.build/Debug-iphoneos/Posiena.build/Objects-normal/arm64/ContentView.d",
+    "diagnostics" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Posiena.build/Debug-iphoneos/Posiena.build/Objects-normal/arm64/ContentView.dia",
+    "index-unit-output-path" : "/Posiena.build/Debug-iphoneos/Posiena.build/Objects-normal/arm64/ContentView.o",
+    "llvm-bc" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Posiena.build/Debug-iphoneos/Posiena.build/Objects-normal/arm64/ContentView.bc",
+    "object" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Posiena.build/Debug-iphoneos/Posiena.build/Objects-normal/arm64/ContentView.o",
+    "swift-dependencies" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Posiena.build/Debug-iphoneos/Posiena.build/Objects-normal/arm64/ContentView.swiftdeps",
+    "swiftmodule" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Posiena.build/Debug-iphoneos/Posiena.build/Objects-normal/arm64/ContentView~partial.swiftmodule"
+  },
+  "/Users/maralmasri/Developer/Private/Posiena/Posiena/Gallery/GalleryTab.swift" : {
+    "const-values" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Posiena.build/Debug-iphoneos/Posiena.build/Objects-normal/arm64/GalleryTab.swiftconstvalues",
+    "dependencies" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Posiena.build/Debug-iphoneos/Posiena.build/Objects-normal/arm64/GalleryTab.d",
+    "diagnostics" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Posiena.build/Debug-iphoneos/Posiena.build/Objects-normal/arm64/GalleryTab.dia",
+    "index-unit-output-path" : "/Posiena.build/Debug-iphoneos/Posiena.build/Objects-normal/arm64/GalleryTab.o",
+    "llvm-bc" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Posiena.build/Debug-iphoneos/Posiena.build/Objects-normal/arm64/GalleryTab.bc",
+    "object" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Posiena.build/Debug-iphoneos/Posiena.build/Objects-normal/arm64/GalleryTab.o",
+    "swift-dependencies" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Posiena.build/Debug-iphoneos/Posiena.build/Objects-normal/arm64/GalleryTab.swiftdeps",
+    "swiftmodule" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Posiena.build/Debug-iphoneos/Posiena.build/Objects-normal/arm64/GalleryTab~partial.swiftmodule"
+  },
+  "/Users/maralmasri/Developer/Private/Posiena/Posiena/Gallery/PhotoStore.swift" : {
+    "const-values" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Posiena.build/Debug-iphoneos/Posiena.build/Objects-normal/arm64/PhotoStore.swiftconstvalues",
+    "dependencies" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Posiena.build/Debug-iphoneos/Posiena.build/Objects-normal/arm64/PhotoStore.d",
+    "diagnostics" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Posiena.build/Debug-iphoneos/Posiena.build/Objects-normal/arm64/PhotoStore.dia",
+    "index-unit-output-path" : "/Posiena.build/Debug-iphoneos/Posiena.build/Objects-normal/arm64/PhotoStore.o",
+    "llvm-bc" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Posiena.build/Debug-iphoneos/Posiena.build/Objects-normal/arm64/PhotoStore.bc",
+    "object" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Posiena.build/Debug-iphoneos/Posiena.build/Objects-normal/arm64/PhotoStore.o",
+    "swift-dependencies" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Posiena.build/Debug-iphoneos/Posiena.build/Objects-normal/arm64/PhotoStore.swiftdeps",
+    "swiftmodule" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Posiena.build/Debug-iphoneos/Posiena.build/Objects-normal/arm64/PhotoStore~partial.swiftmodule"
+  },
+  "/Users/maralmasri/Developer/Private/Posiena/Posiena/PosienaApp.swift" : {
+    "const-values" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Posiena.build/Debug-iphoneos/Posiena.build/Objects-normal/arm64/PosienaApp.swiftconstvalues",
+    "dependencies" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Posiena.build/Debug-iphoneos/Posiena.build/Objects-normal/arm64/PosienaApp.d",
+    "diagnostics" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Posiena.build/Debug-iphoneos/Posiena.build/Objects-normal/arm64/PosienaApp.dia",
+    "index-unit-output-path" : "/Posiena.build/Debug-iphoneos/Posiena.build/Objects-normal/arm64/PosienaApp.o",
+    "llvm-bc" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Posiena.build/Debug-iphoneos/Posiena.build/Objects-normal/arm64/PosienaApp.bc",
+    "object" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Posiena.build/Debug-iphoneos/Posiena.build/Objects-normal/arm64/PosienaApp.o",
+    "swift-dependencies" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Posiena.build/Debug-iphoneos/Posiena.build/Objects-normal/arm64/PosienaApp.swiftdeps",
+    "swiftmodule" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Posiena.build/Debug-iphoneos/Posiena.build/Objects-normal/arm64/PosienaApp~partial.swiftmodule"
+  },
+  "/Users/maralmasri/Developer/Private/Posiena/Posiena/Settings/SettingsTab.swift" : {
+    "const-values" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Posiena.build/Debug-iphoneos/Posiena.build/Objects-normal/arm64/SettingsTab.swiftconstvalues",
+    "dependencies" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Posiena.build/Debug-iphoneos/Posiena.build/Objects-normal/arm64/SettingsTab.d",
+    "diagnostics" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Posiena.build/Debug-iphoneos/Posiena.build/Objects-normal/arm64/SettingsTab.dia",
+    "index-unit-output-path" : "/Posiena.build/Debug-iphoneos/Posiena.build/Objects-normal/arm64/SettingsTab.o",
+    "llvm-bc" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Posiena.build/Debug-iphoneos/Posiena.build/Objects-normal/arm64/SettingsTab.bc",
+    "object" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Posiena.build/Debug-iphoneos/Posiena.build/Objects-normal/arm64/SettingsTab.o",
+    "swift-dependencies" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Posiena.build/Debug-iphoneos/Posiena.build/Objects-normal/arm64/SettingsTab.swiftdeps",
+    "swiftmodule" : "/Users/maralmasri/Developer/Private/Posiena/Build/Intermediates/Posiena.build/Debug-iphoneos/Posiena.build/Objects-normal/arm64/SettingsTab~partial.swiftmodule"
+  }
+}

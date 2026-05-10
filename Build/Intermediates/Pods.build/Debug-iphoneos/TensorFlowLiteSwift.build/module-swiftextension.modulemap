@@ -1,0 +1,5 @@
+
+module TensorFlowLite.Swift {
+  header "TensorFlowLite-Swift.h"
+  requires objc
+}

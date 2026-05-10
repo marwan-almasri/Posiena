@@ -1,0 +1,10 @@
+/Users/maralmasri/Developer/Private/Posiena/Pods/TensorFlowLiteSwift/tensorflow/lite/swift/Sources/CoreMLDelegate.swift
+/Users/maralmasri/Developer/Private/Posiena/Pods/TensorFlowLiteSwift/tensorflow/lite/swift/Sources/Delegate.swift
+/Users/maralmasri/Developer/Private/Posiena/Pods/TensorFlowLiteSwift/tensorflow/lite/swift/Sources/Interpreter.swift
+/Users/maralmasri/Developer/Private/Posiena/Pods/TensorFlowLiteSwift/tensorflow/lite/swift/Sources/InterpreterError.swift
+/Users/maralmasri/Developer/Private/Posiena/Pods/TensorFlowLiteSwift/tensorflow/lite/swift/Sources/Model.swift
+/Users/maralmasri/Developer/Private/Posiena/Pods/TensorFlowLiteSwift/tensorflow/lite/swift/Sources/QuantizationParameters.swift
+/Users/maralmasri/Developer/Private/Posiena/Pods/TensorFlowLiteSwift/tensorflow/lite/swift/Sources/SignatureRunner.swift
+/Users/maralmasri/Developer/Private/Posiena/Pods/TensorFlowLiteSwift/tensorflow/lite/swift/Sources/SignatureRunnerError.swift
+/Users/maralmasri/Developer/Private/Posiena/Pods/TensorFlowLiteSwift/tensorflow/lite/swift/Sources/Tensor.swift
+/Users/maralmasri/Developer/Private/Posiena/Pods/TensorFlowLiteSwift/tensorflow/lite/swift/Sources/TensorFlowLite.swift
